@@ -1,0 +1,4 @@
+interface:
+  display_name: "El Taller de Luz"
+  short_description: "Convierte tu canción en una historia de luz en 3D"
+  default_prompt: "Usa $el-taller-de-luz con mi canción: escúchala, inventa su historia y móntala."
